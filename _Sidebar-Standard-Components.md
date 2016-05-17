@@ -5,3 +5,4 @@
 ## Standard Components
 * [BaseComponent](BaseComponent)
 * [CmsComponent](CmsComponent)
+* [DocumentComponent](DocumentComponent)
