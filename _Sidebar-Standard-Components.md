@@ -7,3 +7,4 @@
 * [CmsComponent](CmsComponent)
 * [DocumentComponent](DocumentComponent)
 * [FormComponent](FormComponent)
+* [LanguageComponent](LanguageComponent)
