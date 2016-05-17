@@ -1,5 +1,6 @@
 # Navigation
 * [Home](Home)
+* [CLI Usage](CLI Usage)
 
 ## Standard Components
 * [BaseComponent](BaseComponent)
