@@ -25,8 +25,8 @@ _[Optional]_
 A comma separated list of IP adresses that are blacklisted and therefor excluded to use the cms. If this parameter is ommited, **no** IPs are by default blacklisted.
 
 ## Example sitemap item
-|Title|URL     |Regex|Component    |Template   |Parameters                                |
-|-----|--------|-----|-------------|-----------|------------------------------------------|
-|Title|/my-page|false|CmsComponent |cms        |cmsPrefix: "cms"                          |
-|     |        |     |             |           |whitelistIps: "127.0.0.1, ::1, localhost" |
-|     |        |     |             |           |blacklistIps: "malicioushost.net"         |
+|Title|URL          |Regex|Component    |Template   |Parameters                                |
+|-----|-------------|-----|-------------|-----------|------------------------------------------|
+|Title|/^\/cms(.*)/ |true |CmsComponent |cms        |cmsPrefix: "cms"                          |
+|     |             |     |             |           |whitelistIps: "127.0.0.1, ::1, localhost" |
+|     |             |     |             |           |blacklistIps: "malicioushost.net"         |
