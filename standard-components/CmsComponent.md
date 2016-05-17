@@ -19,12 +19,14 @@ _[Optional]_
 
 A comma separated list of IP adresses that are whitelisted to use the cms. If this parameter is ommited, **all** IPs are by default whitelisted.
 
-### whitelistIps
+### blacklistIps
 _[Optional]_
 
-A comma separated list of IP adresses that are whitelisted to use the cms. If this parameter is ommited, **all** IPs are by default whitelisted.
+A comma separated list of IP adresses that are blacklisted and therefor excluded to use the cms. If this parameter is ommited, **no** IPs are by default blacklisted.
 
 ## Example sitemap item
-|Title|URL     |Regex|Component    |Template   |Parameters|
-|-----|--------|-----|-------------|-----------|----------|
-|Title|/my-page|false|BaseComponent|my-template|          |
+|Title|URL     |Regex|Component    |Template   |Parameters                                |
+|-----|--------|-----|-------------|-----------|------------------------------------------|
+|Title|/my-page|false|CmsComponent |cms        |cmsPrefix: "cms"                          |
+|     |        |     |             |           |whitelistIps: "127.0.0.1, ::1, localhost" |
+|     |        |     |             |           |blacklistIps: "malicioushost.net"         |
