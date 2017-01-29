@@ -5,10 +5,10 @@ A good point to start is probably the `base.php` template. From there on out
 you can create a folder structure that you feel works best.
 
 #### Components
-Creating custom Components should be done in the `components`. A good default
-template for starting to develop components is found [here](#component).
+Creating custom Components should be done in the `components` folder. A good default
+template for starting to develop components is found [here](#default-component).
 
-**Note:** For instructions on how to use the frontend, see [here](../frontend)
+**Note:** For instructions on how to use the frontend, see [here](../../frontend)
 
 ### Examples
 ## Default Component
