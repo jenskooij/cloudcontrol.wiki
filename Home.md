@@ -8,16 +8,14 @@ you can create a folder structure that you feel works best.
 Creating custom Components should be done in the `components` folder. A good default
 template for starting to develop components is found [here](#default-component).
 
-**Note:** For instructions on how to use the frontend, see [here](../tree/master/frontend)
-
 ### Examples
 ## Default Component
 ```php
 <?php
 namespace components;
 
-use library\components\BaseComponent;
-use library\storage\Storage;
+use \CloudControl\Cms\components\BaseComponent;
+use \CloudControl\Cms\storage\Storage;
 
 class NewComponent extends BaseComponent
 {

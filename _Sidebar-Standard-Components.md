@@ -8,3 +8,4 @@
 * [DocumentComponent](DocumentComponent)
 * [FormComponent](FormComponent)
 * [LanguageComponent](LanguageComponent)
+* [SearchComponent](SearchComponent)
