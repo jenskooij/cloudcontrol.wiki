@@ -29,7 +29,7 @@ class NewComponent extends BaseComponent
      * In the template these variables can be displayed using the
      * following tag: <?=$variable?>
      *
-     * @param \library\storage\Storage $storage
+     * @param \CloudControl\Cms\storage\Storage $storage
      *
      * @return void
      */
