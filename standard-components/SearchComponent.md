@@ -25,3 +25,6 @@ By default `searchResultsParameterName` is set to "searchResults", meaning that 
 |------------|-------------|-----|-------------|-----------|-----------------------------------------------|
 |Search page |/search      |false|SearchComponent|base     |searchParameterName: "q"                       |
 |            |             |     |             |           |searchResultsParameterName: "results"          |
+
+## Parent
+[CachableBaseComponent](CachableBaseComponent)

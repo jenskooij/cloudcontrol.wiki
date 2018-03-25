@@ -25,3 +25,6 @@ By default `documentFolderParameter` is set to "folder", meaning that in the tem
 |-----------|--------------|-----|-----------------------|-----------|------------------------------------------|
 |My page    |/my-page      |false|DocumentFolderComponent|base       |documentFolderPath: "pages/"              |
 |           |              |     |                       |           |documentFolderParameter: "folder"         |
+
+## Parent
+[CachableBaseComponent](CachableBaseComponent)

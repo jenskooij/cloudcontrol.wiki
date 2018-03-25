@@ -16,3 +16,6 @@ _The BaseComponent doesn't have any parameters_
 |-----|--------|-----|-------------|-----------|----------|
 |Title|/my-page|false|BaseComponent|my-template|          |
 
+## Parent
+None
+

@@ -36,3 +36,6 @@ By default `forceRedirect` is set to _false_, meaning that the language will be 
 |Lang |/^\/(.*)/    |true |LanguageComponent|base       |defaultLanguage: "nl"                     |
 |     |             |     |                 |           |acceptedLanguages: "nl,en,fr"             |
 |     |             |     |                 |           |forceRedirect: "true"                     |
+
+## Parent
+None

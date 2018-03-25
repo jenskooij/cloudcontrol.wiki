@@ -35,3 +35,5 @@ The parameters for a namespace, will be passed to the component that is defined 
 |Title|/       |false|MultiComponent|my-template|`contact`: "DocumentComponent"                |
 |     |        |     |              |           |`contact:document`: "my-contact-document-slug"|
 
+## Parent
+[CachableBaseComponent](CachableBaseComponent)

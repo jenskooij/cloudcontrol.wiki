@@ -30,3 +30,6 @@ A comma separated list of IP adresses that are blacklisted and therefor excluded
 |Title|/^\/cms(.*)/ |true |CmsComponent |cms        |cmsPrefix: "cms"                          |
 |     |             |     |             |           |whitelistIps: "127.0.0.1, ::1, localhost" |
 |     |             |     |             |           |blacklistIps: "malicioushost.net"         |
+
+## Parent
+[BaseComponent](BaseComponent)

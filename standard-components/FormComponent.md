@@ -45,3 +45,6 @@ By default `submitOncePerSession` is set to _false_. This parameter defined whet
 |Contact Form|/contact     |false|FormComponent|base       |documentType: "form-document"                  |
 |            |             |     |             |           |responseFolder: "form-responses"               |
 |            |             |     |             |           |thankYouMessage: "Thank you for contacting us."|
+
+## Parent
+[BaseComponent](BaseComponent)

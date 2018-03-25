@@ -5,8 +5,10 @@
 
 ## Standard Components
 * [BaseComponent](BaseComponent)
+* [CachableBaseComponent](CachableBaseComponent)
 * [CmsComponent](CmsComponent)
 * [DocumentComponent](DocumentComponent)
 * [FormComponent](FormComponent)
 * [LanguageComponent](LanguageComponent)
 * [SearchComponent](SearchComponent)
+* [MultiComponent](MultiComponent)

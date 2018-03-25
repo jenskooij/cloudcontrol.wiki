@@ -25,3 +25,5 @@ The amount of time this page can be cached, defaults to `P7D`, which is seven da
 |Title|/my-page|false|CachableBaseComponent|my-template|`cachable`: true |
 |     |        |     |                     |           |`maxage`: P14D   |
 
+## Parent
+[BaseComponent](BaseComponent)

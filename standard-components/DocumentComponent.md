@@ -38,3 +38,6 @@ Example using a static document, which will fetch the document "My Page" on uri 
 |My page    |/my-page      |false|DocumentComponent|base       |folder: "pages/"                          |
 |           |              |     |                 |           |document: "my-page"                       |
 |           |              |     |                 |           |documentParameterName: "myPage"           |
+
+## Parent
+[NotFoundComponent](NotFoundComponent)
