@@ -12,12 +12,12 @@ This component is meant for combining multiple components in one sitemap item.
 ### self:cachable
 _[Optional]_
 
-Equal to parent component [CacheableBaseComponent](/jenskooij/cloudcontrol/wiki/CacheableBaseComponent)'s parameter cachable.
+Equal to parent component [CachableBaseComponent](CachableBaseComponent)'s parameter cachable.
 
 ### self:maxage
 _[Optional]_
 
-Equal to parent component [CacheableBaseComponent](/jenskooij/cloudcontrol/wiki/CacheableBaseComponent)'s parameter cachable.
+Equal to parent component [CachableBaseComponent](CachableBaseComponent)'s parameter cachable.
 
 ### _namespace_
 _[Optional]_
