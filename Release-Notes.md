@@ -1,2 +1,2 @@
 # v1.0.x
-Release still in development
+This is the current version. Find the latest release [here](https://github.com/jenskooij/cloudcontrol/releases).
